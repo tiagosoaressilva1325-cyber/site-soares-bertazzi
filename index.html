@@ -95,6 +95,10 @@ header.site-header {
   line-height: 1.2;
 }
 
+.logo-wrap { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-wrap .heart { width: 42px; height: 42px; flex: none; display: block; }
+.logo-txt { font-weight: inherit; }
+
 .logo span {
   display: block;
   color: var(--terracotta);
@@ -507,6 +511,28 @@ section {
   background: var(--navy);
 }
 
+.photo-card {
+  border-radius: var(--radius);
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.video-embed video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  background: #000;
+}
+
 .video-embed iframe {
   width: 100%;
   height: 100%;
@@ -813,7 +839,7 @@ footer.site-footer .foot-name {
 
 <header class="site-header">
   <div class="header-inner">
-    <a href="#" class="logo">Soares Bertazzi<span>Reformas &amp; Acabamentos</span></a>
+    <a href="#" class="logo logo-wrap"><svg class="heart" viewBox="-12 -14 88 88" aria-hidden="true"><rect x="-12" y="-14" width="88" height="88" rx="20" fill="#F7F3E8"/><path d="M32 54C14 41 5 31 5 19.5 5 11 11.5 5 19.5 5 25 5 29.5 8 32 12.5 34.5 8 39 5 44.5 5 52.5 5 59 11 59 19.5 59 31 50 41 32 54Z" fill="#e8a088"/><path d="M32 12.5C34.5 8 39 5 44.5 5 52.5 5 59 11 59 19.5 59 31 50 41 32 54Z" fill="#c9785f"/><path d="M32 54C14 41 5 31 5 19.5 5 11 11.5 5 19.5 5 25 5 29.5 8 32 12.5 34.5 8 39 5 44.5 5 52.5 5 59 11 59 19.5 59 31 50 41 32 54Z" fill="none" stroke="#33363b" stroke-width="5" stroke-linejoin="round"/></svg><b class="logo-txt">Soares Bertazzi<span>Reformas &amp; Acabamentos</span></b></a>
     <button class="nav-toggle" onclick="document.querySelector('.main-nav').classList.toggle('open')" aria-label="Abrir menu">&#9776;</button>
     <nav class="main-nav">
       <a href="#" class="active">Início</a>
@@ -891,6 +917,33 @@ footer.site-footer .foot-name {
   </div>
 </section>
 
+<section id="obras" style="background:var(--white); border-top:1px solid var(--border-soft);">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Nossas obras</div>
+      <h2>Mão na massa, do começo ao fim</h2>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-item">
+        <div class="photo-card"><img src="foto-1.jpg" alt="Equipe na obra" loading="lazy"></div>
+        <p class="video-caption">Equipe na obra</p>
+      </div>
+      <div class="testimonial-item">
+        <div class="photo-card"><img src="foto-2.jpg" alt="Instalação de piso" loading="lazy"></div>
+        <p class="video-caption">Instalação de piso</p>
+      </div>
+      <div class="testimonial-item">
+        <div class="photo-card"><img src="foto-3.jpg" alt="Banheiro com nicho iluminado e box de vidro" loading="lazy"></div>
+        <p class="video-caption">Banheiro com nicho iluminado e box de vidro</p>
+      </div>
+      <div class="testimonial-item">
+        <div class="photo-card"><img src="foto-4.jpg" alt="Assentamento de porcelanato" loading="lazy"></div>
+        <p class="video-caption">Assentamento de porcelanato</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="depoimentos" style="background:var(--cream);">
   <div class="container">
     <div class="section-head">
@@ -901,27 +954,39 @@ footer.site-footer .foot-name {
     <div class="testimonial-grid">
       <div class="testimonial-item">
         <div class="video-embed">
-          <iframe src="https://www.youtube.com/embed/9wpvCGP122o" title="Antes e depois — Condomínio Mix Ipiranga" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          <video src="reforma-1.mp4#t=0.5" controls playsinline preload="metadata" title="Depoimento do cliente"></video>
         </div>
-        <p class="video-caption">Antes e depois — Condomínio Mix Ipiranga</p>
+        <p class="video-caption">Depoimento do cliente</p>
       </div>
       <div class="testimonial-item">
         <div class="video-embed">
-          <iframe src="https://www.youtube.com/embed/Gwmo-xyhnyg" title="Reforma — Gran Cazas Sacomã" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          <video src="reforma-2.mp4#t=0.5" controls playsinline preload="metadata" title="Antes e depois — apartamento entregue sem piso, forro e bancada"></video>
         </div>
-        <p class="video-caption">Reforma — Gran Cazas Sacomã</p>
+        <p class="video-caption">Antes e depois — apartamento entregue sem piso, forro e bancada</p>
       </div>
       <div class="testimonial-item">
         <div class="video-embed">
-          <iframe src="https://www.youtube.com/embed/xNicKxiJz8c" title="Reforma — Gran Cazas Sacomã" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          <video src="reforma-3.mp4#t=0.5" controls playsinline preload="metadata" title="Banheiro — antes e agora"></video>
         </div>
-        <p class="video-caption">Reforma — Gran Cazas Sacomã</p>
+        <p class="video-caption">Banheiro — antes e agora</p>
       </div>
       <div class="testimonial-item">
         <div class="video-embed">
-          <iframe src="https://www.youtube.com/embed/RNHpdsBUPcc" title="Instalação de bancada" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          <video src="reforma-4.mp4#t=0.5" controls playsinline preload="metadata" title="Apartamento pronto — acabamento final"></video>
         </div>
-        <p class="video-caption">Instalação de bancada</p>
+        <p class="video-caption">Apartamento pronto — acabamento final</p>
+      </div>
+      <div class="testimonial-item">
+        <div class="video-embed">
+          <video src="reforma-5.mp4#t=0.5" controls playsinline preload="metadata" title="Assentamento de porcelanato"></video>
+        </div>
+        <p class="video-caption">Assentamento de porcelanato</p>
+      </div>
+      <div class="testimonial-item">
+        <div class="video-embed">
+          <video src="reforma-6.mp4#t=0.5" controls playsinline preload="metadata" title="Forro de gesso em andamento"></video>
+        </div>
+        <p class="video-caption">Forro de gesso em andamento</p>
       </div>
     </div>
   </div>
